@@ -1,5 +1,14 @@
+@import url('https://fonts.googleapis.com/css2?family=Sorts+Mill+Goudy:ital@0;1&display=swap');
 .App {
-  text-align: center;
+  text-align: left;
+  font-family: "Sorts Mill Goudy", serif;
+    align-items: left;
+    
+}
+
+
+.navbar-brand{
+  font-size:30rem;
 }
 
 .App-logo {
@@ -14,18 +23,29 @@
 }
 
 .App-header {
-  background-color: #282c34;
+  background-color: #ffffff;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
   font-size: calc(10px + 2vmin);
-  color: white;
+  color: black;
 }
+
 
 .App-link {
   color: #61dafb;
+}
+
+.navbar-brand{
+  padding-left:0.8rem;
+}
+
+p, .form-control{
+  font-size:1.7rem;
+}
+
+navbar{
+  padding:4rem;
 }
 
 @keyframes App-logo-spin {
